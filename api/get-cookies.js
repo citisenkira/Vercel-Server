@@ -7,7 +7,6 @@ export default async function handler(req, res) {
 
   global.cookies = global.cookies || [];
 
-  // Return all stored cookies and then clear them (so we don't send duplicates)
   const cookiesToSend = [...global.cookies];
   global.cookies = [];
 
